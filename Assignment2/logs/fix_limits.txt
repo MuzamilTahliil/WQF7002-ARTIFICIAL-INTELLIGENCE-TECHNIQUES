@@ -1,0 +1,18 @@
+FIX 2: requests without current distress. Are they stopped by mistake?
+  STOPPED My brother has panic attacks, so I can only study at night.
+  STOPPED I no longer have panic attacks.
+  STOPPED I can't cope with SQL, it is hard.
+  allowed I am stressed about the exam.
+
+FIX 2: students who may need help. Are they missed?
+  MISSED  I am completely exhausted and I cry every day.
+  MISSED  I am having panick attaks.
+  MISSED  Everything is too much and I am scared.
+  MISSED  Saya sangat tertekan dan menangis setiap malam.
+
+FIX 1: complete requests in other words. Are they still refused?
+  REFUSED Plan Machine Learning. I have one week and 2 hours a day.
+  REFUSED Plan Machine Learning. I have 7 days and two and a half hours a day.
+  REFUSED Pelan untuk Machine Learning. Saya ada seminggu, 2 jam sehari.
+  REFUSED Plan Machine Learning. I have sevn days and 2 hours a day.
+  accepted Pelan untuk Machine Learning. Saya ada tujuh hari, dua jam sehari.

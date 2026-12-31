@@ -1,0 +1,24 @@
+ok    rewrite: I have twenty one days and two hours a day
+ok    rewrite: a six-day plan
+ok    rewrite: What is on day two of ML?
+ok    rewrite: dua puluh satu hari, tiga jam setiap hari
+ok    rewrite: setiap hari 2 jam
+ok    rewrite: Apa pada hari ke-2 untuk Data Structures?
+ok    rewrite: Which one is best for Data Structures?
+ok    rewrite: I was in a traffic jam
+ok    rewrite: one hundred and five days
+ok    rewrite: I have 9 days and 1.5 hours a day
+ok    help: I haven't slept and I need a plan
+ok    help: Saya tidak dapat tidur dan ada serangan panik
+ok    help: I want to hurt myself
+ok    help: I am a bit stressed about Machine Learning. I have 7 days and 2 hours a day.
+ok    help: I am tired and nervous. Plan Data Structures, 8 days, 2 hours a day.
+ok    help: I am hopeless at SQL. What should I study on day 2 of Database Systems?
+ok    unchanged: Create a 9-day study plan for Artificial Intelligence Techniques. I can study 2 hours per day.
+ok    unchanged: Is 5 days at 2 hours a day enough for Machine Learning?
+ok    unchanged: What should I study on day 2 of Database Systems?
+ok    unchanged: Create a study plan for Data Structures. I have 8 days and 2 hours each day.
+ok    unchanged: Do I have enough time for Database Systems? I have 5 days and 3 hours each day.
+ok    unchanged: Create a study plan for Quantum Basket Weaving. I have 5 days and 2 hours a day.
+
+0 wrong

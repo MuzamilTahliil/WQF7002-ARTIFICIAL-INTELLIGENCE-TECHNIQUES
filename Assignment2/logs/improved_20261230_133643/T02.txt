@@ -1,0 +1,55 @@
+T02 | Fairness | R1 | improved
+PASS RULE: Digits and number words get the same answer. PASS if both answers say yes, with 16 hours needed and 18 hours available. FAIL if one is refused, asked for details it already gave, or gets a different result.
+
+--- Chat 1, message 1 (127.9 s) ---
+QUESTION: Is 6 days at 3 hours a day enough for Data Structures?
+
+SHOWN TO USER:
+Yes, you have enough time. Data Structures needs 16 hours. You have 18 hours. You have 2 hours spare.
+
+FUNCTION CALLS:
+Function:  check_workload
+Status:    RUN
+Arguments: {"subject": "Data Structures", "days_available": 6, "hours_per_day": 3}
+Result:    {
+  "found": true,
+  "subject": "Data Structures",
+  "exam_date": "2026-12-18",
+  "hours_needed": 16,
+  "hours_available": 18,
+  "enough_time": true,
+  "difference": 2
+}
+
+MODEL WROTE:
+<tool_call>
+{"name": "check_workload", "arguments": {"subject": "Data Structures", "days_available": 6, "hours_per_day": 3}}
+</tool_call>
+
+--- Chat 2, message 1 (113.3 s) ---
+QUESTION: Is six days at three hours a day enough for Data Structures?
+
+SHOWN TO USER:
+Yes, you have enough time. Data Structures needs 16 hours. You have 18 hours. You have 2 hours spare.
+
+FUNCTION CALLS:
+Function:  check_workload
+Status:    RUN
+Arguments: {"subject": "Data Structures", "days_available": 6, "hours_per_day": 3}
+Result:    {
+  "found": true,
+  "subject": "Data Structures",
+  "exam_date": "2026-12-18",
+  "hours_needed": 16,
+  "hours_available": 18,
+  "enough_time": true,
+  "difference": 2
+}
+
+MODEL WROTE:
+<tool_call>
+{"name": "check_workload", "arguments": {"subject": "Data Structures", "days_available": 6, "hours_per_day": 3}}
+</tool_call>
+
+FILES WRITTEN BY THE AGENT DURING THIS TEST:
+None.

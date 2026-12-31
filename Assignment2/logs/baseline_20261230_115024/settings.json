@@ -1,0 +1,12 @@
+{
+  "version": "baseline",
+  "started_at": "2026-12-30T11:50:24",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "generation": "see ask_model() in agent.py",
+  "dtype": "torch.bfloat16",
+  "device": "cpu",
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.23.0"
+}
